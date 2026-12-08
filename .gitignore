@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# Java
+*.class
+
+# VS Code
+.vscode/
+
+# Secrets locaux
+.env
+.env.*
+!.env.example
